@@ -86,3 +86,11 @@ ________________________________________________________________________________
 | Responsibility                                         | Collaborators       |
 |---------------------------------------------------------|---------------------|
 | Manage pictures for user's profile, posters and facilities     | ProfilePic, Poster, FacilityPic |
+_______________________________________________________________________________________________________________________________________________________
+
+**QRCODE**
+
+| Responsibility                                         | Collaborators       |
+|---------------------------------------------------------|---------------------|
+|Generates a QR code for an event                         | Organizer|
+|Links specific event details with a unique code          | Entrant |
