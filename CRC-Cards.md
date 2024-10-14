@@ -4,6 +4,13 @@
 | Manages user details like name, email, phone, etc.                 | Entrant               |
 | Generates and manage user profiles like profile pics               | EventList             |
 
+**Back Side (Details)**
+
+| **Attributes**         | **Methods**            | **Design Notes**              |
+| ---------------------- | ---------------------- | ----------------------------- |
+| - attribute1: type      | - method1(param): type | - Design decision or note 1    |
+| - attribute2: type      | - method2(param): type | - Design decision or note 2    |
+
 **ENTRANT**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
