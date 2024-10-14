@@ -4,6 +4,7 @@ USER
 | User       | Manage user details like name, email, phone, etc.                 | Entrant               |
 |            | Generate and manage user profiles like profile pics               | EventList             |
 
+
 ENTRANT
 | Class      | Responsibility                                                   | Collaborators         |
 |------------|-------------------------------------------------------------------|-----------------------|
@@ -11,11 +12,6 @@ ENTRANT
 |            | Manage notifications related to event participation               | Notification          |
 |            | Scan QR codes for event participation                             | QRCode                |
 
-EVENTLIST
-| Class      | Responsibility                                                   | Collaborators         |
-|------------|-------------------------------------------------------------------|-----------------------|
-| EventList  | Maintain lists of event participants (waiting list, etc.)         | Entrant               |
-|            | Manage event lists for users                                      | User                  |
 
 ORGANIZER
 | Class      | Responsibility                                                   | Collaborators         |
@@ -24,27 +20,30 @@ ORGANIZER
 |            | Generate QR codes for events                                      | QRCode                |
 |            | Manage the profile of facilities                                  | Facility              |
 
+
 EVENT
 | Class      | Responsibility                                                   | Collaborators         |
 |------------|-------------------------------------------------------------------|-----------------------|
-| Event      | Manage event details (facility, registration deadline, etc.)      | Facility              |
+| Event      | Manage event details like facility, date, registration deadline, etc.      | Facility              |
 |            | Track entrants and manage their participation                     | Entrant               |
 |            | Assign a poster to the event                                      | Poster                |
 |            | Generate QR code for event                                        | QRCode                |
 
-QRCODE
+
+EVENTLIST
 | Class      | Responsibility                                                   | Collaborators         |
 |------------|-------------------------------------------------------------------|-----------------------|
-| QRCode     | Manage QR codes for event registration                            | Event                 |
-|            | Scan codes to confirm entrant participation                       | Entrant               |
+| EventList  | Maintain lists of event participants like waiting list, selected list final list etc.         | Entrant               |
+|            | Manage event lists for users                                      | User                  |
+
 
 FACILITY
 | Class      | Responsibility                                                   | Collaborators         |
 |------------|-------------------------------------------------------------------|-----------------------|
-| Facility   | Maintain facility details (location, name, pictures)              | Event                 |
+| Facility   | Maintain facility details such as location, name, pictures              | Event                 |
+
 
 NOTIFICATION
 | Class      | Responsibility                                                   | Collaborators         |
 |------------|-------------------------------------------------------------------|-----------------------|
 | Notification | Send and receive event-related notifications                    | Entrant               |
-
