@@ -8,84 +8,83 @@
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
 | Join and leave events                                             | Event                 |
-| Manage notifications related to event participation               | Notification          |
-| Scan QR codes for event participation                             | QRCode                |
+| Manages notifications related to event participation               | Notification          |
+| Scans QR codes for event participation                             | QRCode                |
 
 **ORGANIZER**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Create and manage events                                          | Event                 |
-| Generate QR codes for events                                      | QRCode                |
-| Manage the profile of facilities                                  | Facility              |
+| Creates and manages events                                          | Event                 |
+| Generates QR codes for events                                      | QRCode                |
+| Manages the profile of facilities                                  | Facility              |
 
 
 **ADMIN**
 | Responsibility                                          | Collaborators       |
 |---------------------------------------------------------|---------------------|
-| Manage admin-specific tasks                             | Organizer           |
+| Manages admin-specific tasks                             | Organizer           |
 
 _______________________________________________________________________________________________________________________________________________________
 **EVENT**
 | Responsibility                                                   | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Manage event details like facility, date, registration deadline, etc.      | Facility              |
-| Track entrants and manage their participation                     | Entrant               |
-| Assign a poster to the event                                      | Poster                |
-| Generate QR code for event                                        | QRCode                |
+| Manages event details like facility, date, registration deadline, etc.      | Facility              |
+| Tracks entrants and manages their participation                     | Entrant               |
+| Assigns a poster to the event                                      | Poster                |
 
 ****EVENTLIST****
 | Responsibility                                                   | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Maintain lists of event participants like waiting list, selected list final list etc.         | Entrant               |
-| Manage event lists for users                                      | User                  |
+| Maintains lists of event participants like waiting list, selected list final list etc.         | Entrant               |
+| Manages event lists for users                                      | User                  |
 
 **FACILITY**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Maintain facility details such as location, name, pictures        | Event                 |
+| Maintains facility details such as location, name, pictures        | Event                 |
 
 __________________________________________________________________________________________________________
 
 **NOTIFICATION**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Send and receive event-related notifications                      | Entrant               |
+| Sends and receives event-related notifications                      | Entrant               |
 _______________________________________________________________________________________________________________________________________________________
 
 **ACCEPTEDNOTIF**
-| Class             | Responsibility                                          | Collaborators       |
-|-------------------|---------------------------------------------------------|---------------------|
-| AcceptedNotif     | Notify users about event participation acceptance       | Notification        |
+| Responsibility                                          | Collaborators       |
+|---------------------------------------------------------|---------------------|
+| Notifies the users about event participation acceptance       | Notification        |
 
 **NOTACCEPTEDNOTIF**
-| Class             | Responsibility                                          | Collaborators       |
-|-------------------|---------------------------------------------------------|---------------------|
-| NotAcceptedNotif  | Notify users about event participation rejection        | Notification        |
+| Responsibility                                          | Collaborators       |
+|---------------------------------------------------------|---------------------|
+| Notifies the users about event participation rejection        | Notification        |
 
 **ACCEPTEDRESPONSENOTIF**
-| Class             | Responsibility                                         | Collaborators       |
-|-------------------|--------------------------------------------------------|---------------------|
-| AcceptedResponseNotif | Handle acceptance or rejection responses           | Notification        |
+| Responsibility                                         | Collaborators       |
+|--------------------------------------------------------|---------------------|
+| Handles acceptance or rejection responses              | Notification        |
 _______________________________________________________________________________________________________________________________________________________
 **POSTER**
-| Class             | Responsibility                                         | Collaborators       |
-|-------------------|--------------------------------------------------------|---------------------|
-| Poster            | Represent promotional poster for events                | Event               |
+| Responsibility                                         | Collaborators       |
+|--------------------------------------------------------|---------------------|
+| Represents promotional poster for events               | Event               |
 _______________________________________________________________________________________________________________________________________________________
 **PROFILEPIC**
-| Class             | Responsibility                                         | Collaborators       |
-|-------------------|--------------------------------------------------------|---------------------|
-| ProfilePic        | Manage user's profile picture                          | User                |
+| Responsibility                                         | Collaborators       |
+|--------------------------------------------------------|---------------------|
+| Manages user's profile picture                         | User                |
 _______________________________________________________________________________________________________________________________________________________
 **FACILITYPIC**
-| Class             | Responsibility                                         | Collaborators       |
-|-------------------|--------------------------------------------------------|---------------------|
-| FacilityPic       | Manage pictures of the facility                         | Facility            |
+| Responsibility                                         | Collaborators       |
+|--------------------------------------------------------|---------------------|
+| Manages pictures of the facility                       | Facility            |
 _______________________________________________________________________________________________________________________________________________________
 **IMAGE**
 | Responsibility                                         | Collaborators       |
 |---------------------------------------------------------|---------------------|
-| Manage pictures for user's profile, posters and facilities     | ProfilePic, Poster, FacilityPic |
+| Manages pictures for user's profile, posters and facilities     | ProfilePic, Poster, FacilityPic |
 _______________________________________________________________________________________________________________________________________________________
 
 **QRCODE**
