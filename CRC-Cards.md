@@ -58,49 +58,50 @@ ________________________________________________________________________________
 **NOTIFICATION**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Sends and receives event-related notifications                      | Entrant               |
+| Class for keeping track of notification details / creating notifications that go to Users (Entrants) from Organizers (attributes such as dateTimeStamp, UserTo, UserFrom, notifMessage...         | Organizer, Entrant, User               |
 _______________________________________________________________________________________________________________________________________________________
 
-**ACCEPTEDNOTIF**
+**INVITEDNOTIF**
 | Responsibility                                          | Collaborators       |
 |---------------------------------------------------------|---------------------|
-| Notifies the users about event participation acceptance       | Notification        |
+| Subclass of notification that contains notification archetype (message) going to Users who have been selected from pooling process to participate in event (whether drawn the first time or through a replacement draw when another User declined participation)  | Notification, EventList's selectedList Array of Entrants       |
 
 _______________________________________________________________________________________________________________________________________________________
 
-**NOTACCEPTEDNOTIF**
+**REJECTIONNOTIF**
 | Responsibility                                          | Collaborators       |
 |---------------------------------------------------------|---------------------|
-| Notifies the users about event participation rejection        | Notification        |
+| Subclass of notification that contains notification archetype (message) going to Users who have not been selected from pooling process to participate in event upon initial draw | Notification, EventList's selectedList Array of Entrants |
 
 _______________________________________________________________________________________________________________________________________________________
 
-**ACCEPTEDRESPONSENOTIF**
-| Responsibility                                         | Collaborators       |
-|--------------------------------------------------------|---------------------|
-| Handles acceptance or rejection responses              | Notification        |
+**FINALNOTIF**
+| Responsibility                                          | Collaborators       |
+|---------------------------------------------------------|---------------------|
+| Subclass of notification that contains notification archetype (message) going to Users who are a part of the Final List of Entrants going to the Event | Notification, EventList's finalList Array of Entrants |
+
 _______________________________________________________________________________________________________________________________________________________
 **POSTER**
 | Responsibility                                         | Collaborators       |
 |--------------------------------------------------------|---------------------|
-| Represents promotional poster for events               | Event               |
+| Represents promotional poster for events               | Subclass of Image class, Event               |
 _______________________________________________________________________________________________________________________________________________________
 **PROFILEPIC**
 | Responsibility                                         | Collaborators       |
 |--------------------------------------------------------|---------------------|
-| Manages user's profile picture                         | User                |
+| Manages user's profile picture (deterministically generated or uploaded one)                         | Subclass of Image class, User                |
 _______________________________________________________________________________________________________________________________________________________
 **FACILITYPIC**
 | Responsibility                                         | Collaborators       |
 |--------------------------------------------------------|---------------------|
-| Manages pictures of the facility                       | Facility            |
+| Manages pictures of the facility                       | Subclass of Image class, Facility, Organizer            |
 
 _______________________________________________________________________________________________________________________________________________________
 
 **IMAGE**
 | Responsibility                                         | Collaborators       |
 |---------------------------------------------------------|---------------------|
-| Manages pictures for user's profile, posters and facilities     | ProfilePic, Poster, FacilityPic |
+| Superclass for user's profile, posters and facilities     | ProfilePic, Poster, FacilityPic |
 
 _______________________________________________________________________________________________________________________________________________________
 
@@ -108,7 +109,5 @@ ________________________________________________________________________________
 
 | Responsibility                                         | Collaborators       |
 |---------------------------------------------------------|---------------------|
-|Generates a QR code for an event                         | Organizer|
-|Links specific event details with a unique code          | Entrant |
-
+| QR Code class (hashed QR code data)                       | Organizer |
 _______________________________________________________________________________________________________________________________________________________
