@@ -1,6 +1,5 @@
 
-https://www.figma.com/design/LvuX3OONMMB8AZHy7H7evs/Yapper-App?node-id=0-1&t=1kqn7xHbIGyY1Vc3-1
-
+https://www.figma.com/design/LvuX3OONMMB8AZHy7H7evs/Yapper-App?node-id=210-754&t=0isbQ71ZBphhIFem-1
 
 # Storyboard
 ![Group 52](https://github.com/user-attachments/assets/e0ab4846-cef8-4630-8592-a019eff41c37)
