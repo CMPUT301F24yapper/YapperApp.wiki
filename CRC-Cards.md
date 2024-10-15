@@ -16,9 +16,9 @@
 **ENTRANT**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Join and leave events                                             | Event                 |
-| Manages notifications related to event participation               | Notification          |
-| Scans QR codes for event participation                             | QRCode                |
+| Can join & leave events (unique Entrant methods) plus keeps track of an EventList for the HomePage (visual list of Events they have registered in)                              | Event, EventList (part of Event class) |        
+| Manages notifications related to event participation (allows them to accept & decline them)              | Notification          |
+| Scans QR codes to pull up event details / event pages                            | QRCode                |
 
 **ORGANIZER**
 | Responsibility                                                    | Collaborators         |
