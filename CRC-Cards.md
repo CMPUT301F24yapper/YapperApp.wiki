@@ -22,7 +22,7 @@
 **ADMIN**
 | Responsibility                                          | Collaborators       |
 |---------------------------------------------------------|---------------------|
-| Manages admin-specific tasks (removing events, profiles, images, hashed QR code data) |                             | Events, User, Image & Poster classes (Poster extends Image), QRCode classes          | 
+| Manages admin-specific tasks (removing events, profiles, images, hashed QR code data)                           | Events, User, Image & Poster classes (Poster extends Image), QRCode classes          | 
 | Can browse all events, profiles, and images | Event, EventList, User, Image & Poster classes (Poster extends Image) |
 | Can remove facilities that violate app policy | Facility |
 
