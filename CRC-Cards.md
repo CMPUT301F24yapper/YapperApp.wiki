@@ -3,7 +3,7 @@
 |--------------------------------------------------------------------|-----------------------|
 | Manages user details like name, email, phone, device_id, as well as type of user i.e. role(s)...       | Class named 'Role' which is a part of User class |                                                   
 | Generates and manage user profiles (profile updatable details such as automatically generated / uploaded profile pictures / editable user fields such as name, email...)             | ProfilePic            |
-| When a User is instantiated, they have an attribute called<br>roles which is an ArrayList - this is a list of the different roles User can take on / access methods from<br> (at least one role, i.e. they can be just an Entrant, or have access to Entrant & Organizer role, etc...)             | Entrant, Organizer, Admin classes |
+| When a User is instantiated, the User class manages which role(s) they have access to through Boolean methods (e.g. checkIsEntrant()) & an arrayList of type <Role> for their complete list of roles (at least one role, i.e. they can be just an Entrant, or have access to Entrant & Organizer role, etc...)             | Role class, as well as Entrant, Organizer, & Admin classes (all extend the Role class) |
 
 _______________________________________________________________________________________________________________________________________________________
 
