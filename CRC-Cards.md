@@ -36,24 +36,22 @@ ________________________________________________________________________________
 **EVENT**
 | Responsibility                                                   | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Manages event details like facility, date, registration deadline, etc.      | Facility              |
-| Tracks entrants and manages their participation                     | Entrant               |
-| Assigns a poster to the event                                      | Poster                |
+| Manages event details like facility, date, registration deadline, event poster, QR code...   | Facility, Poster, QRCode             |
+| Tracks entrants and manages their participation                     | EventList, User             | 
 
 _______________________________________________________________________________________________________________________________________________________
 
 ****EVENTLIST****
 | Responsibility                                                   | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Maintains lists of event participants like waiting list, selected list final list etc.         | Entrant               |
-| Manages event lists for users                                      | User                  |
+| Maintains / manages lists of event participants like Waiting List, Selected List, Final List, & Cancelled List        | User              |
 
 _______________________________________________________________________________________________________________________________________________________
 
 **FACILITY**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Maintains facility details such as location, name, pictures        | Event                 |
+| Class for facility details such as location, name, pictures        | In a one-to-one relationship with Organizer             |
 
 _______________________________________________________________________________________________________________________________________________________
 
