@@ -6,4 +6,4 @@ https://www.figma.com/design/LvuX3OONMMB8AZHy7H7evs/Yapper-App?node-id=210-754&t
 
 
 # UI Mockups
-<img width="16384" alt="Yapper App (10)" src="https://github.com/user-attachments/assets/bc8fcb19-2ae1-4a9b-a62e-4ab423801dbe">
+![Yapper App (3)](https://github.com/user-attachments/assets/9396f31f-4ccf-412b-b7e2-f256683e6cdd)
