@@ -5,20 +5,12 @@
 | Generates and manage user profiles (profile updatable details such as automatically generated / uploaded profile pictures / editable user fields such as name, email...)             | ProfilePic            |
 | When a User is instantiated, they have an attribute called<br>roles which is an ArrayList - this is a list of the different roles User can take on / access methods from<br> (at least one role, i.e. they can be just an Entrant, or have access to Entrant & Organizer role, etc...)             | Entrant, Organizer, Admin classes |
 
-
-**Back Side (Details)**
-
-| **Attributes**         | **Methods**            | **Design Notes**              |
-| ---------------------- | ---------------------- | ----------------------------- |
-| - attribute1: type      | - method1(param): type | - Design decision or note 1    |
-| - attribute2: type      | - method2(param): type | - Design decision or note 2    |
-
 **ENTRANT**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
 | Can join & leave events (unique Entrant methods) plus keeps track of an EventList for the HomePage (visual list of Events they have registered in)                              | Event, EventList (part of Event class) |        
 | Manages notifications related to event participation (allows them to accept & decline them)              | Notification          |
-| Scans QR codes to pull up event details / event pages                            | QRCode                |
+| Scans QR codes to pull up event details / event pages                        | QRCode  |            
 
 **ORGANIZER**
 | Responsibility                                                    | Collaborators         |
