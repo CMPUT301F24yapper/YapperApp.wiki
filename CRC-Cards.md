@@ -4,10 +4,10 @@
 | Manages user details like name, email, phone, device_id, etc       | Entrant               |                                                     
 | Generates and manage user profiles like profile pics               | EventList             |
 | When a User is instantiated, they have an attribute called roles   | Entrant, Organizer,   |                                  
-| which is an ArrayList - this is a list of the different roles the  | Admin Classes         |
-| User can have & access methods from (at least one role, i.e. they  |                       |
-| can be just an Entrant, or have access to Entrant & Organizer role,|                       |
-| etc...)                                                            |                       |
+  which is an ArrayList - this is a list of the different roles the  | Admin Classes         |
+  User can have & access methods from (at least one role, i.e. they  |                       |
+  can be just an Entrant, or have access to Entrant & Organizer role,|                       |
+  etc...)                                                            |                       |
 
 **Back Side (Details)**
 
