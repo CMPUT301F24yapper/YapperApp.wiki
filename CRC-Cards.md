@@ -15,15 +15,16 @@
 **ORGANIZER**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Creates and manages events                                          | Event                 |
+| Creates and manages (updates) events & event details              | Event, EventList |                              
 | Generates QR codes for events                                      | QRCode                |
-| Manages the profile of facilities                                  | Facility              |
-
+| Creates & manages their facility profile                                | Facility              |
 
 **ADMIN**
 | Responsibility                                          | Collaborators       |
 |---------------------------------------------------------|---------------------|
-| Manages admin-specific tasks                             | Organizer           |
+| Manages admin-specific tasks (removing events, profiles, images, hashed QR code data) |                             | Events, User, Image & Poster classes (Poster extends Image), QRCode classes          | 
+| Can browse all events, profiles, and images | Event, EventList, User, Image & Poster classes (Poster extends Image) |
+| Can remove facilities that violate app policy | Facility |
 
 _______________________________________________________________________________________________________________________________________________________
 **EVENT**
