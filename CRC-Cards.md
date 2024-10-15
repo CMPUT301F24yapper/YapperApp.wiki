@@ -10,7 +10,7 @@ ________________________________________________________________________________
 **ENTRANT**
 | Responsibility                                                    | Collaborators         |
 |-------------------------------------------------------------------|-----------------------|
-| Can join & leave events (unique Entrant methods) plus keeps track of an EventList for the HomePage (visual list of Events they have registered in)                              | Event, EventList (part of Event class) |        
+| Unique Entrant methods such as joining & leaving Events. Also keeps track of an EventList for the Entrant HomePage (visual list of Events they have registered in)                              | Event, EventList (part of Event class) |        
 | Manages notifications related to event participation (allows them to accept & decline them)              | Notification          |
 | Scans QR codes to pull up event details / event pages                        | QRCode  |  
 
