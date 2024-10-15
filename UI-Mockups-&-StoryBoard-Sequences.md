@@ -2,8 +2,8 @@
 https://www.figma.com/design/LvuX3OONMMB8AZHy7H7evs/Yapper-App?node-id=210-754&t=0isbQ71ZBphhIFem-1
 
 # Storyboard
-![Group 52](https://github.com/user-attachments/assets/e0ab4846-cef8-4630-8592-a019eff41c37)
+![Yapper App (9)](https://github.com/user-attachments/assets/b39402db-8e15-4d1f-b318-c2fb4f7ac204)
 
 
 # UI Mockups
-![Group 43](https://github.com/user-attachments/assets/2e36e95c-9906-4ce0-9bab-41e602c742fd)
+![Yapper App (8)](https://github.com/user-attachments/assets/756d92f7-bc36-44ca-9f4a-d3f9088a00ea)
