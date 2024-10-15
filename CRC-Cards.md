@@ -21,6 +21,7 @@ ________________________________________________________________________________
 |-------------------------------------------------------------------|-----------------------|
 | Creates and manages (updates) events & event details              | Event, EventList |                              
 | Generates QR codes for events                                      | QRCode                |
+| Manage Event Lists by removing pending Selected Entrants (who haven't accepted their invite) | Event, EventList, User / Entrant
 | Creates & manages their facility profile                                | Facility      |
 
 _______________________________________________________________________________________________________________________________________________________      
